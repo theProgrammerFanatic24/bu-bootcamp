@@ -1,0 +1,11 @@
+=== Grade Analysis Report ===
+Total scores processed: 10
+Average score : 89.3
+The Lowest score is  : 67
+ The Highest score is : 100
+Grade Distribution : 
+A (90-100) : 6
+B (80-89) :  2
+C (70-79) : 1
+D (60-69) : 1
+F (below 60) : 0
