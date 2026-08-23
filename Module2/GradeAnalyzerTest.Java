@@ -35,4 +35,15 @@ public class GradeAnalyzerTest {
         ArrayList<Integer> scores = new ArrayList<>(Arrays.asList(88, 88, 88)); 
         assertEquals(88.0, GradeAnalyzer.calculateAverage(scores)); 
     }
+    @Test 
+    void calculateAverage_doesntsstopcalculatingforoutofrangenumbers(){
+        ArrayList<Integer> scores = new ArrayList<>(Arrays.asList(150,-25 ,999,93,-40,86,250,93,-10,98)); 
+        assertEquals(169.4, GradeAnalyzer.calculateAverage(scores));
+
+    }
+     @Test 
+    void calculateAverage_throwexceptionwhencalculatingforoutofrangenumbers(){
+        ArrayList<Integer> scores = new ArrayList<>(Arrays.asList(150,-25 ,999,93,-40,86,250,93,-10,98)); 
+       assertThrows(IllegalArgumentException.class, () -> GradeAnalyzer.calculateAverage(scores));
+    }
 }
